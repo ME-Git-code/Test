@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+// TypeScript may complain about side-effect CSS imports in some setups.
+// @ts-ignore
 import "./globals.css";
 
 export const metadata: Metadata = {

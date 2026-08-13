@@ -2,7 +2,7 @@ import { GoogleGenerativeAI } from "@google/generative-ai";
 
 const apiKey = process.env.GEMINI_API_KEY || "";
 
-export function getGeminiModel(modelName: string = "gemini-1.5-flash") {
+export function getGeminiModel(modelName: string = "gemini-2.5-flash") {
   if (!apiKey) return null;
   const genAI = new GoogleGenerativeAI(apiKey);
   return genAI.getGenerativeModel({ model: modelName });

@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getServerSupabase } from "@/lib/supabase";
-import { scoreTest } from "@/lib/rasch";
+import { getServerSupabase } from "../../../lib/supabase";
+import { scoreTest } from "../../../lib/rasch";
 
 export const runtime = "nodejs";
 

@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getGeminiModel, safeParseJson } from "@/lib/gemini";
+import { getGeminiModel, safeParseJson } from "../../../lib/gemini";
 
 export const runtime = "nodejs";
 

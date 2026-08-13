@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import type { ParsedTest, ParsedQuestion } from "@/app/api/parse-pdf/route";
+import type { ParsedTest, ParsedQuestion } from "../../app/api/parse-pdf/route";
 
 type ResultState = {
   theta: number;
